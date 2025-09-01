@@ -1,0 +1,38 @@
+/* STARS */
+.star-container {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+    /* evita interaccion con los elementos*/
+   z-index: -1;
+
+  .star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    /* widht y height determinan el tamano base, luego js lo randomiza*/
+    background: rgb(239, 239, 144);
+    border-radius: 50%;
+    opacity: 0.8;
+    animation: twinkle 3s infinite ease-in-out;
+    /* la animacion ocurre infinitas veces, con easing suave*/
+    
+  }
+}
+
+/* Efecto de parpadeo */
+/* cambia solamente la opacidad de la estrella*/
+@keyframes twinkle {
+
+  /* Al principio y al final de la animacion*/
+  0%,
+  100% {
+    opacity: 0.2;
+  }
+
+  /* En el medio de la animacion*/
+  50% {
+    opacity: 1;
+  }
+}

@@ -1,0 +1,63 @@
+/* Siempre tené una hoja base (variables + reset).
+
+Dividí en layout (estructura global) y components (piezas reutilizables).
+
+Usá hojas por página solo si tienen estilos exclusivos.
+
+Cuanto más crezca el proyecto, más útil es seguir una metodología (BEM, ITCSS, etc.). */
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+:root {
+    /* fonts */
+    --font-display: "Press Start 2P", system-ui;
+    --font-body: "Roboto Mono", monospace;
+
+    /* Colors */
+    --color-light-pink: #F288AF;
+    --color-pink: #D93682;
+    --color-black: #010206;
+
+    --background: var(--color-black);
+
+    /* fonts sizes */
+    --fs-base: 1rem; /* 16px */
+    --fs-sm: 0.875rem; /* 14px */
+    --fs-lg: 1.25rem; /* 20px */
+    --fs-xl: 2rem; /* 32px */
+
+}
+
+
+html {
+    box-sizing: border-box;
+}
+
+
+*,
+*::after,
+*::before {
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+body {
+    font-family: var(--font-body);
+    margin: 0;
+    height: 100vh;
+    background: var(--color-black);
+}
+
+.wrapper { 
+    max-width: 1200px; 
+    margin: 0 auto; }

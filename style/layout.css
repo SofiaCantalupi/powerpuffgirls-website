@@ -1,0 +1,16 @@
+
+header {
+    .navbar {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        z-index: 100;
+
+        .navbar-logo {
+            img {
+                width: 20rem;
+            }
+
+        }
+        
+    }
+}
